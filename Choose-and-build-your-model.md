@@ -6,3 +6,5 @@ Keras applications
 
 
 # Customize standard models
+
+# Losses
