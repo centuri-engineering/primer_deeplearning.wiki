@@ -1,4 +1,4 @@
-Welcome to the primer_deeplearning wiki!
+Welcome to the centuri deep learning wiki!
 The structure is planned as:
 
 1. [Intro](https://github.com/centuri-engineering/primer_deeplearning/wiki/Intro)
