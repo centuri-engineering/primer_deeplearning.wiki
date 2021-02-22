@@ -15,5 +15,8 @@ From TF2.x, you can easily profile your device resource usage using the tensorbo
 See [here](https://www.tensorflow.org/tensorboard/tensorboard_profiling_keras) for more details
 
 
-why monitor GPU usage?
-Sometimes you
+## Why monitor GPU usage?
+Sometimes GPU might be unavailable due to incorrect library installation, or you might want to optimize your model training performance by checking the GPU utilization over time. 
+If you see your GPU usage only peaked at a given frequency and spaced by large period of low usage, you're probably bottlenecked by CPU (dataloading, preprocessing....) as your GPU are idling most of the time. Optimizing your data input pipeline (so that data loading by CPU and calculation on GPU could be optimally overlapped), or move preprocessing operations to GPU might increase your GPU usage, hence your training speed. 
+
+See tensorflow's [guide](https://www.tensorflow.org/guide/data_performance) of optimizing performance
