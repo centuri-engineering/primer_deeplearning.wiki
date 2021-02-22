@@ -1,6 +1,6 @@
 1. [Intro](https://github.com/centuri-engineering/primer_deeplearning/wiki/Intro)
 2. [System setup](https://github.com/centuri-engineering/primer_deeplearning/wiki/System-setup)
-3. [Simple examples](https://github.com/centuri-engineering/primer_deeplearning/wiki/Simple-examples)
+3. [GPU status](https://github.com/centuri-engineering/primer_deeplearning/wiki/gpu-status)
 4. [Data input](https://github.com/centuri-engineering/primer_deeplearning/wiki/Data-input)
 5. [Choose and build your model](https://github.com/centuri-engineering/primer_deeplearning/wiki/Choose-and-build-your-model)
 6. [Training](https://github.com/centuri-engineering/primer_deeplearning/wiki/Training)
