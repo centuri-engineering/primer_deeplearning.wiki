@@ -1,8 +1,10 @@
 Some recommendations on the data input pipeline
-# Data Loading
+
 ## Load all data in memory
 If your data is small enough to fit into memory, it might be the easiest way to handle data input. 
 However, most of the time your data would be too large to load into memory, especially when working on microscopy images.
+
+[Here](https://www.tensorflow.org/tutorials/load_data/numpy) shows how the images stored as numpy arrays could be combined into tensorflow dataset.
 
 ## Load data on the fly
 In this scenario, a list of filepath is loaded first. During training runtime, a small fraction (batch) of files picked from the list will be read from harddisk. 
@@ -32,15 +34,3 @@ Such that we can directly use Keras's high level API to load images and correspo
 
 If you have complicated labels relationships to each images, the above method might not be feasible. For example, there are multiple labels per image, or each image has a continuous score instead of discrete label. Although not very elegant, one possibility is to write those informations in the image filename and parse them into corresponding labels while loading data. A more adapted solution is to use the TFRecord format, so that different data type can be stored together with images and also divided into suitable chunks for better CPU loading performance. 
 See [TFRecrod tutorial](https://www.tensorflow.org/tutorials/load_data/tfrecord) 
-
-# Image preprocessing
-## resizing
-
-## scaling
-
-## augmentation
-
-
-# Performance optimization
-Data/Image loading from harddisk is using CPU. If the pipeline was not optimized, GPU might be idling for data input. Prefetching 
-(preload data for next batches while GPU is doing calculation), adjust the number of multiprocessing worker, or moving some preprocessing steps to GPU could balancing loads between CPU and GPU and thus largely improve the overall execution time.
