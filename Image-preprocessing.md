@@ -8,7 +8,7 @@ In the task of segmentation where you want delineate object borders at single pi
 ## scaling (normalization)
 In conventional image deep learning task such as imagenet and in many tutorials, the images are first normalized with dataset statistics (mean, std). For example, pixel values are first subtracted with dataset mean and then divided by dataset standard deviation. This is because in such task focusing on non-scientific images, the brightness/contrast (scene) is important for the model to understand the context of the images. However, in most microscopy images, the context is fixed and global (whole image) brightness/contrast usually don't have any meaning. In this situation, we are more interested in local variation of pixel values and it would better to use per image normalization (pixel values substract with image mean and divide by image std). 
 
-In scientific imaging, the dynamic range of pixel value is usually quite large. (e.g. 0-65535).  
+Sometimes the image pixel values are highly skewed (e.g. a very few extra bright pixels) it might be useful to do some non-linear transformations (e.g. gamma correction) or cut-off those (potentially non-informative) extreme values.  
 
 ## augmentation
 
