@@ -11,8 +11,13 @@ In conventional image deep learning task such as imagenet and in many tutorials,
 Sometimes the image pixel values are highly skewed (e.g. a very few extra bright pixels) it might be useful to do some non-linear transformations (e.g. gamma correction) or cut-off those (potentially non-informative) extreme values.  
 
 ## augmentation
+While there are built-in tf.image API's to perform basic augmentations like rotation and flip, there are also some handy libraries like Albumentations, imgaug... which give you more ready-made augmentation functions and control over the randomness. 
 
+https://www.tensorflow.org/tutorials/images/data_augmentation
+https://albumentations.ai/docs/examples/tensorflow-example/
 
 # Performance optimization
 Data/Image loading from harddisk is using CPU. If the pipeline was not optimized, GPU might be idling for data input. Prefetching 
 (preload data for next batches while GPU is doing calculation), adjust the number of multiprocessing worker, or moving some preprocessing steps to GPU could balancing loads between CPU and GPU and thus largely improve the overall execution time.
+
+See [tensorflow's guide on data performance](https://www.tensorflow.org/guide/data_performance)
