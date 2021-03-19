@@ -14,6 +14,7 @@ Sometimes the image pixel values are highly skewed (e.g. a very few extra bright
 While there are built-in tf.image API's to perform basic augmentations like rotation and flip, there are also some handy libraries like Albumentations, imgaug... which give you more ready-made augmentation functions and control over the randomness. 
 
 https://www.tensorflow.org/tutorials/images/data_augmentation
+
 https://albumentations.ai/docs/examples/tensorflow-example/
 
 # Performance optimization
